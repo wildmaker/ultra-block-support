@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ultra Block 技术支持 / Support">
+    <title>技术支持 — Ultra Block</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="shell">
+      <nav aria-label="主导航">
+        <a class="brand" href="./">Ultra Block</a>
+        <div class="nav-links">
+          <a href="privacy.html">隐私政策</a>
+          <a href="#english">English</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="shell">
+      <article class="document">
+        <p class="eyebrow">Support</p>
+        <h1>技术支持</h1>
+        <p class="language-note">
+          Ultra Block 需要 iOS 17 或更高版本，并使用 Apple 屏幕使用时间授权。
+        </p>
+
+        <h2>首次设置</h2>
+        <ol>
+          <li>设置并确认一串 16 位数字安全口令。</li>
+          <li>让可信任的朋友生成 P-256 密钥对，只把公钥粘贴到 App。</li>
+          <li>点击“授权”，允许个人屏幕使用时间管理。</li>
+          <li>选择要远离的 App、类别或网站，然后开启 Ultra Block。</li>
+        </ol>
+
+        <h2>无法开启屏蔽</h2>
+        <p>
+          请确认系统授权状态为“已授权”、至少选择了一个屏蔽对象，并已完成安全口令与
+          朋友恢复公钥配置。若授权已被撤销，请在系统设置中重新允许后再次开启。
+        </p>
+
+        <h2>忘记安全口令</h2>
+        <p>
+          点击“忘记口令？向朋友获取签名令牌”，生成一次性挑战。把挑战与计划设置的
+          新口令交给持有离线私钥的朋友签名，再将返回的令牌粘贴回 App。挑战会在
+          15 分钟后失效。开发者无法读取或恢复你的口令。
+        </p>
+
+        <h2>仍然需要帮助？</h2>
+        <p>
+          请在
+          <a href="https://github.com/wildmaker/ultra-block-support/issues/new">GitHub 支持区提交问题</a>。
+          请附上 iOS 版本、问题步骤和错误提示，但不要提交安全口令、朋友私钥或恢复令牌。
+        </p>
+
+        <hr>
+
+        <section id="english" lang="en">
+          <p class="eyebrow">English</p>
+          <h1>Support</h1>
+          <p class="language-note">
+            Ultra Block requires iOS 17 or later and Apple Screen Time authorization.
+          </p>
+
+          <h2>First-time setup</h2>
+          <ol>
+            <li>Create and confirm a 16-digit safety passcode.</li>
+            <li>Ask a trusted friend to generate a P-256 key pair and paste only the public key into the app.</li>
+            <li>Tap Authorize to allow individual Screen Time management.</li>
+            <li>Select apps, categories, or websites, then enable Ultra Block.</li>
+          </ol>
+
+          <h2>Blocking cannot be enabled</h2>
+          <p>
+            Confirm that Screen Time is authorized, at least one item is selected,
+            and both the safety passcode and friend-recovery public key are configured.
+            If authorization was revoked, grant it again in system settings and retry.
+          </p>
+
+          <h2>Forgotten safety passcode</h2>
+          <p>
+            Choose the friend-token recovery option to create a one-time challenge.
+            Send the challenge and intended new passcode to the trusted friend who
+            holds the offline private key. Paste the returned token into Ultra Block.
+            Challenges expire after 15 minutes. The developer cannot read or recover
+            your passcode.
+          </p>
+
+          <h2>Need more help?</h2>
+          <p>
+            <a href="https://github.com/wildmaker/ultra-block-support/issues/new">Open a support issue on GitHub</a>
+            with your iOS version, steps, and error text. Never include a safety
+            passcode, friend private key, or recovery token.
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer class="shell">
+      © 2026 张寒冰 · Ultra Block
+    </footer>
+  </body>
+</html>
